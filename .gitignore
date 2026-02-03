@@ -1,0 +1,10 @@
+bin/
+obj/
+TestResults/
+
+.idea/
+*.sln.DotSettings.user
+*.user
+*.suo
+*.userosscache
+*.sln.doccache

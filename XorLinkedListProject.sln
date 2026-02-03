@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XorLinkedListProject", "XorLinkedListProject\XorLinkedListProject.csproj", "{37F04EA2-79B9-4D2C-AAED-5E1C72008C80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XorLinkedListTests", "XorLinkedListTests\XorLinkedListTests.csproj", "{B8A223AA-7C42-4206-8341-7C6A130FDFDD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{37F04EA2-79B9-4D2C-AAED-5E1C72008C80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37F04EA2-79B9-4D2C-AAED-5E1C72008C80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37F04EA2-79B9-4D2C-AAED-5E1C72008C80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37F04EA2-79B9-4D2C-AAED-5E1C72008C80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8A223AA-7C42-4206-8341-7C6A130FDFDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8A223AA-7C42-4206-8341-7C6A130FDFDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8A223AA-7C42-4206-8341-7C6A130FDFDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8A223AA-7C42-4206-8341-7C6A130FDFDD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
