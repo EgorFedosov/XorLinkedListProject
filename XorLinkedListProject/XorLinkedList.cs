@@ -48,16 +48,11 @@ public class XorLinkedList : IEnumerable<uint>
 
     public uint Append(uint value)
     {
-        if (Empty)
-        {
-            var addr = Allocate(value, NotFound, NotFound);
-            First = addr;
-            Last = addr;
-            return addr;
-        }
-        var oldLast = Last;
-        var newAddr = Allocate(value, oldLast, NotFound);
-        Buffer[oldLast + 1] ^= NotFound ^ newAddr;
+        var newAddr = Allocate(value, Last, NotFound);
+
+        if (Last != NotFound) Buffer[Last + 1] ^= NotFound ^ newAddr;
+        else First = newAddr;
+
         Last = newAddr;
         return newAddr;
     }
